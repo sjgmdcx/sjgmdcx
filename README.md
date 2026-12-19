@@ -1,4 +1,6 @@
-![sjgmdcx](sjgmdcx-banner.svg)
+<div align="center">
+
+<img src="sjgmdcx-banner.svg" alt="sjgmdcx" width="100%">
 
 # 👋 Hey, I'm Simon aka sjgmdcx
 
@@ -9,6 +11,8 @@ South African by birth, based in Ireland. I like finding out how things work, th
 `sjg` is my initials. `mdcx` is 1610 in Roman numerals, the postcode of Edenvale, Johannesburg, where I grew up. Lowercase because old Unix habits die hard.
 
 🔗 [LinkedIn](https://www.linkedin.com/in/sjgmdcx/)
+
+</div>
 
 ## What I'm into
 
