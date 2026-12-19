@@ -1,12 +1,14 @@
 ![sjgmdcx](sjgmdcx-banner.svg)
 
-# Hey, I'm Simon aka sjgmdcx 👋
+# 👋 Hey, I'm Simon aka sjgmdcx
 
-`sjg` is my initials. `mdcx` is 1610 in Roman numerals, the postcode of Edenvale, Johannesburg, where I grew up. Lowercase because old Unix habits die hard.
+**AI Agent Builder · Cloud Architect · Chaos Engineering Fan · Linux Nerd · Mac Obsessive · Home Lab Tinkerer**
 
 South African by birth, based in Ireland. I like finding out how things work, then how they fail.
 
-I build and break things for fun: AI agents, cloud platforms, Linux boxes and a home lab that is never quite finished.
+`sjg` is my initials. `mdcx` is 1610 in Roman numerals, the postcode of Edenvale, Johannesburg, where I grew up. Lowercase because old Unix habits die hard.
+
+🔗 [LinkedIn](https://www.linkedin.com/in/sjgmdcx/)
 
 ## What I'm into
 
