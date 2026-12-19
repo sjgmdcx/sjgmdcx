@@ -1,16 +1,35 @@
-## Hi there 👋
+![sjgmdcx](sjgmdcx-banner.svg)
 
-<!--
-**sjgmdcx/sjgmdcx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Simon aka sjgmdcx 👋
 
-Here are some ideas to get you started:
+`sjg` is my initials. `mdcx` is 1610 in Roman numerals, the postcode of Edenvale, Johannesburg, where I grew up. Lowercase because old Unix habits die hard.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+South African by birth, based in Ireland. I like finding out how things work, then how they fail.
+
+I build and break things for fun: AI agents, cloud platforms, Linux boxes and a home lab that is never quite finished.
+
+## What I'm into
+
+**AI.** Agents, and making them reliable enough to trust.
+
+**Cloud.** AWS and GCP first. Terraform and Pulumi for the infrastructure, Kubernetes and Helm to run it. GitHub Actions for my own CI/CD, and GitOps for Kubernetes workloads, with ArgoCD and Tekton alongside.
+
+**Security.** Blue team, DevSecOps and cloud security. The long-term itch is an AI-driven blue team, built on top of the open-source ARTEX project, that can respond to an attack while it is happening.
+
+**Chaos engineering.** Gremlin is my tool of choice, and I want to push it further than scheduled experiments.
+
+**Linux.** Omarchy, Ubuntu, Kali, Talos and Alpine. Mac mad as well.
+
+## Languages
+
+Python and TypeScript are the focus, with Node.js and React on top. Go is next, for how simple it is to read, then Rust, for its speed. I'll start on both once the first two feel second nature.
+
+## Home lab
+
+Kubernetes on Talos, GitOps with ArgoCD, and whatever else I'm breaking this month. Write-ups will land here as the repos do.
+
+## Elsewhere
+
+Career history and credentials: [LinkedIn](https://www.linkedin.com/in/sjgmdcx/)
+
+_Views and projects here are my own._
