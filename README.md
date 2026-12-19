@@ -16,7 +16,8 @@ South African by birth, based in Ireland. I like finding out how things work, th
 
 </div>
 
-## What I'm into
+### <img src="headings/bar.svg" height="26" alt=""> What I'm Into
+<img src="headings/rule.svg" width="100%" height="2" alt="">
 
 **AI.** Agents, and making them reliable enough to trust.
 
@@ -24,19 +25,22 @@ South African by birth, based in Ireland. I like finding out how things work, th
 
 **Security.** Blue team, DevSecOps and cloud security. The long-term itch is an AI-driven blue team, built on top of the open-source ARTEX project, that can respond to an attack while it is happening.
 
-**Chaos engineering.** Gremlin is my tool of choice, and I want to push it further than scheduled experiments.
+**Chaos Engineering.** Gremlin is my tool of choice, and I want to push it further than scheduled experiments.
 
 **Linux.** Omarchy, Ubuntu, Kali, Talos and Alpine. Mac mad as well.
 
-## Languages
+### <img src="headings/bar.svg" height="26" alt=""> Languages
+<img src="headings/rule.svg" width="100%" height="2" alt="">
 
 Python and TypeScript are the focus, with Node.js and React on top. Go is next, for how simple it is to read, then Rust, for its speed. I'll start on both once the first two feel second nature.
 
-## Home lab
+### <img src="headings/bar.svg" height="26" alt=""> Home Lab
+<img src="headings/rule.svg" width="100%" height="2" alt="">
 
 Kubernetes on Talos, GitOps with ArgoCD, and whatever else I'm breaking this month. Write-ups will land here as the repos do.
 
-## Elsewhere
+### <img src="headings/bar.svg" height="26" alt=""> Elsewhere
+<img src="headings/rule.svg" width="100%" height="2" alt="">
 
 Career history and credentials: [LinkedIn](https://www.linkedin.com/in/sjgmdcx/)
 
