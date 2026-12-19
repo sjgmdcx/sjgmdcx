@@ -12,6 +12,7 @@ South African by birth, based in Ireland. I like finding out how things work, th
 
 <a href="https://www.linkedin.com/in/sjgmdcx/"><img src="badges/linkedin.svg" alt="LinkedIn" height="44"></a>
 <a href="https://www.instagram.com/sjgmdcx"><img src="badges/instagram.svg" alt="Instagram" height="44"></a>
+<a href="https://youtube.com/@sjgmdcx"><img src="badges/youtube.svg" alt="YouTube" height="44"></a>
 
 </div>
 
