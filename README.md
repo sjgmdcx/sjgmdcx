@@ -10,7 +10,8 @@ South African by birth, based in Ireland. I like finding out how things work, th
 
 `sjg` is my initials. `mdcx` is 1610 in Roman numerals, the postcode of Edenvale, Johannesburg, where I grew up. Lowercase because old Unix habits die hard.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/sjgmdcx/)
+<a href="https://www.linkedin.com/in/sjgmdcx/"><img src="badges/linkedin.svg" alt="LinkedIn" height="44"></a>
+<a href="https://www.instagram.com/sjgmdcx"><img src="badges/instagram.svg" alt="Instagram" height="44"></a>
 
 </div>
 
