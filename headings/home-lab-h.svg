@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="32" viewBox="0 0 320 32" role="img" aria-label="Home Lab">
+  <style>text{fill:#1f2328}@media (prefers-color-scheme:dark){text{fill:#e6edf3}}</style>
+  <rect x="0" y="7.5" width="4.5" height="16.5" rx="1.2" fill="#c27d54"/>
+  <text x="14" y="24" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600">Home Lab</text>
+</svg>
