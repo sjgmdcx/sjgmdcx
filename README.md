@@ -4,7 +4,7 @@
 
 # 👋 Hey, I'm Simon aka sjgmdcx
 
-**AI Agent Builder · Cloud Architect · Chaos Engineering Fan · Linux Nerd · Mac Obsessive · Home Lab Tinkerer**
+**AI Agent Builder · Cloud Architect · Chaos Engineer · Linux Nerd · Mac Obsessed · Home Lab Tinkerer**
 
 South African by birth, based in Ireland. I like finding out how things work, then how they fail.
 
